@@ -1,0 +1,6 @@
+[
+  { "name": "Week 1", "projects": 2, "activities": 5, "placements": 1 },
+  { "name": "Week 2", "projects": 4, "activities": 7, "placements": 1 },
+  { "name": "Week 3", "projects": 3, "activities": 6, "placements": 2 },
+  { "name": "Week 4", "projects": 5, "activities": 8, "placements": 3 }
+]

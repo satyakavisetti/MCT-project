@@ -1,0 +1,41 @@
+[
+  {
+    "id": "student-001",
+    "name": "Aditi Sharma",
+    "email": "student@example.com",
+    "college": "Global Institute of Technology",
+    "field": "Computer Science",
+    "profileCompletion": 88,
+    "academics": {
+      "tenth": "95%",
+      "twelfth": "93%",
+      "cgpa": "9.2",
+      "branch": "Computer Science",
+      "specialization": "Full Stack Development"
+    },
+    "careerGoals": [
+      "Secure a software engineering internship",
+      "Contribute to open-source education tools",
+      "Build a strong technical portfolio"
+    ],
+    "codingProfiles": [
+      { "platform": "GitHub", "handle": "aditi-sharma", "progress": "Active" },
+      { "platform": "LeetCode", "handle": "aditi_codes", "progress": "Consistent" },
+      { "platform": "HackerRank", "handle": "aditi_hack", "progress": "Advanced" }
+    ],
+    "certifications": [
+      { "title": "React Developer Bootcamp", "provider": "Frontend Masters", "year": 2025 },
+      { "title": "Data Structures in JavaScript", "provider": "Coursera", "year": 2024 }
+    ],
+    "achievements": [
+      { "title": "Hackathon Winner", "description": "Won first place in national hackathon for campus recruitment platform." },
+      { "title": "Scholarship Award", "description": "Received merit scholarship for academic excellence." }
+    ],
+    "placementTracking": {
+      "status": "interviewing",
+      "offers": 2,
+      "lastUpdate": "2026-06-10"
+    },
+    "resume": "Experienced student with strong problem solving skills and full stack development experience. Passionate about collaborative design and cloud-native applications."
+  }
+]

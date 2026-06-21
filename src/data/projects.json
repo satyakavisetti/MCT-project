@@ -1,0 +1,16 @@
+[
+  {
+    "id": "proj-001",
+    "title": "Campus Connect",
+    "description": "A platform connecting students with mentors, project collaborators, and placement resources.",
+    "category": "Web Application",
+    "status": "In progress"
+  },
+  {
+    "id": "proj-002",
+    "title": "Resume Analyzer",
+    "description": "Automated resume evaluation tool for placement preparation.",
+    "category": "AI / Analytics",
+    "status": "Completed"
+  }
+]
